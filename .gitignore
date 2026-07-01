@@ -1,0 +1,7 @@
+pyproject.toml
+shl_env
+.python-version
+
+
+__pycache__/
+*.py[cod]
