@@ -1,7 +1,28 @@
+# Python project files
 pyproject.toml
-shl_env
 .python-version
 
+# Virtual environments
+shl_env/
 
+# Bytecode and caches
 __pycache__/
 *.py[cod]
+*
+
+# Environment files
+.env
+
+# Data files and generated artifacts
+data/raw/
+data/processed/
+app/catalog/embeddings.pkl
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Editor directories
+.vscode/
+
